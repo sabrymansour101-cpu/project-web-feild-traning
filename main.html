@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Electronicس – Hardware Parts Store</title>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">Elic<span>tronics</span> ⚡</a>
+  <nav>
+    <a href="#shop">Shop</a><a href="#why">Why us</a>
+    <button class="cart-btn" id="cartBtn" aria-label="Open cart">🛒 Cart · <span id="count">0</span></button>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <canvas id="net"></canvas>
+  <div class="hero-inner">
+    <span class="tag">New: ESP32 &amp; sensor bundles</span>
+    <h1>Build anything with <em>quality hardware parts</em></h1>
+    <p>Microcontrollers, sensors, components and tools for students, makers and engineers. Fast shipping, tested parts.</p>
+    <a class="cta" href="#shop">Browse parts →</a>
+  </div>
+</div>
+
+<div class="stats reveal">
+  <div><b data-n="1200">0</b><span>Parts in stock</span></div>
+  <div><b data-n="15000">0</b><span>Happy makers</span></div>
+  <div><b data-n="48">0</b><span>Hour delivery</span></div>
+</div>
+
+<section id="shop">
+  <h2 class="reveal">Shop hardware</h2>
+  <p class="sub reveal">Pick a category and add parts to your cart.</p>
+  <div class="filters reveal" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="why">
+  <h2 class="reveal">Why VoltBit?</h2>
+  <p class="sub reveal">Everything you need to go from idea to working prototype.</p>
+  <div class="feat">
+    <div class="reveal"><span>🧪</span><h3>Tested parts</h3><p>Every board is checked before shipping.</p></div>
+    <div class="reveal"><span>🚚</span><h3>Fast delivery</h3><p>Most orders leave within 24 hours.</p></div>
+    <div class="reveal"><span>🎓</span><h3>Student friendly</h3><p>Kits and bundles built for projects.</p></div>
+    <div class="reveal"><span>🔧</span><h3>Tech support</h3><p>Wiring help and datasheets included.</p></div>
+  </div>
+</section>
+
+<footer>© 2026 VoltBit Electronics. All rights reserved.</footer>
+
+<div class="shade" id="shade"></div>
+<aside id="drawer" aria-label="Shopping cart">
+  <div class="ah"><h3>Your cart</h3><button class="x" id="close" aria-label="Close cart">✕</button></div>
+  <div id="items"></div>
+  <div class="total"><span>Total</span><span id="total">$0.00</span></div>
+  <button class="buy" id="buy">Checkout</button>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
